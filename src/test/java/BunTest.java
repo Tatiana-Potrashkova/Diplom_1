@@ -7,26 +7,25 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class BunTest {
 
+    private static final String TEST_NAME = "black bun";
+    private static final float TEST_PRICE = 100;
+
     private Bun bun;
 
     @BeforeEach
     public void beforeEach() {
-        bun = new Bun("black bun", 100);
+        bun = new Bun(TEST_NAME, TEST_PRICE);
     }
 
     @Test
-    @DisplayName("Метод getName() возвращает имя булки")
+    @DisplayName("Метод getName() возвращает название булки")
     public void getNameReturnNameBun() {
-        String expectedName = "black bun";
-        String actualName = bun.getName();
-        assertEquals(expectedName, actualName,"Название булки должно быть 'black bun'");
+        assertEquals(TEST_NAME, bun.getName(),"Название булки должно быть 'black bun'");
     }
 
     @Test
     @DisplayName("Метод getPrice() возвращает цену булки")
     public void getPriceReturnPriceBun() {
-        float expectedPrice = 100;
-        float actualPrice = bun.getPrice();
-        assertEquals(expectedPrice, actualPrice,0.001f,"Цена булки должна быть 100");
+        assertEquals(TEST_PRICE, bun.getPrice(),0.001f,"Цена булки должна быть 100");
     }
 }
