@@ -1,7 +1,8 @@
+package praktikum;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
-import praktikum.Bun;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -19,13 +20,13 @@ public class BunTest {
 
     @Test
     @DisplayName("Метод getName() возвращает название булки")
-    public void getNameReturnNameBun() {
-        assertEquals(TEST_NAME, bun.getName(),"Название булки должно быть 'black bun'");
+    public void getNameReturnBunName() {
+        assertEquals(TEST_NAME, bun.getName(),("Название булки должно быть '" + TEST_NAME + "'"));
     }
 
     @Test
     @DisplayName("Метод getPrice() возвращает цену булки")
-    public void getPriceReturnPriceBun() {
-        assertEquals(TEST_PRICE, bun.getPrice(),0.001f,"Цена булки должна быть 100");
+    public void getPriceReturnBunPrice() {
+        assertEquals(TEST_PRICE, bun.getPrice(),0.001f,("Цена булки должна быть " + TEST_PRICE));
     }
 }
